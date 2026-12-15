@@ -23,6 +23,7 @@ import { template as receiptScanner } from "./receipt-scanner"
 import { template as rewardsmaxxing } from "./rewardsmaxxing"
 import { template as smores } from "./smores"
 import { template as timeKeeper } from "./time-keeper"
+import { template as unfollowKarma } from "./unfollow-karma"
 import { template as travelGuru } from "./travel-guru"
 import { template as vet } from "./vet"
 import { template as watchdog } from "./watchdog"
@@ -52,6 +53,7 @@ export const templates: Template[] = [
   rewardsmaxxing,
   smores,
   timeKeeper,
+  unfollowKarma,
   travelGuru,
   vet,
   watchdog,
