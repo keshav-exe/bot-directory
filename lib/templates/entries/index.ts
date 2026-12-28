@@ -8,6 +8,7 @@ import { template as carmackbot } from "./carmackbot"
 import { template as clipper } from "./clipper"
 import { template as danPatrick } from "./dan-patrick"
 import { template as dewey } from "./dewey"
+import { template as downalertAlerts } from "./downalert-alerts"
 import { template as earningsDesk } from "./earnings-desk"
 import { template as fantasyFootball } from "./fantasy-football"
 import { template as floor } from "./floor"
@@ -37,6 +38,7 @@ export const templates: Template[] = [
   clipper,
   danPatrick,
   dewey,
+  downalertAlerts,
   earningsDesk,
   fantasyFootball,
   floor,
